@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varanasi Taxi Service</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+html{scroll-behavior:smooth}
+body{background:#f8fafc}
+.container{max-width:1100px;margin:auto;padding:20px}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zoom{from{transform:scale(.9)}to{transform:scale(1)}}
+
+.nav{position:sticky;top:0;background:white;display:flex;justify-content:space-between;align-items:center;padding:15px 25px;box-shadow:0 2px 10px rgba(0,0,0,.08);z-index:99}
+.logo{font-size:22px;font-weight:700;color:#e53935;animation:zoom .7s}
+.btn{padding:12px 22px;border-radius:30px;text-decoration:none;color:white;font-weight:500;display:inline-block;transition:.3s}
+.btn:hover{transform:scale(1.08)}
+.call{background:#e53935}
+.whatsapp{background:#25D366}
+
+.hero{background:linear-gradient(120deg,#fff,#ffe9e9);text-align:center;padding:80px 20px;animation:fadeUp 1s}
+.hero h1{font-size:44px;color:#e53935}
+.hero p{margin:15px 0;color:#555;font-size:18px}
+
+.strip{background:#0f172a;color:white;text-align:center;padding:15px;font-size:14px}
+.section{padding:70px 20px;text-align:center}
+.section h2{margin-bottom:35px;font-size:30px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:white;padding:25px;border-radius:18px;box-shadow:0 10px 25px rgba(0,0,0,.08);transition:.4s;animation:fadeUp 1s}
+.card:hover{transform:translateY(-10px)}
+.card img{width:100%;border-radius:12px;margin-bottom:15px}
+
+.contact{background:#fff0f0}
+.map{width:100%;height:300px;border:0;margin-top:20px;border-radius:12px}
+.footer{background:#0f172a;color:white;text-align:center;padding:25px}
+
+.floating{position:fixed;bottom:15px;right:15px;display:flex;flex-direction:column;gap:10px}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="logo">🚕 VARANASI TAXI</div>
+  <a href="tel:9305264752" class="btn call">Call Now</a>
+</div>
+
+<section class="hero">
+  <h1>Varanasi Taxi Service</h1>
+  <p>Fast • Safe • Affordable Cab Service in Varanasi</p>
+  <a href="https://wa.me/919305264752?text=I want to book a cab" class="btn whatsapp">Book on WhatsApp</a>
+  <a href="tel:9305264752" class="btn call">Call Now</a>
+</section>
+
+<div class="strip">📍 Pickup in 10 mins • 🕒 24x7 Available • 💰 Best Price</div>
+
+<section class="section">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">🚖 Local Ride in Varanasi</div>
+<div class="card">🛣️ Outstation Trips</div>
+<div class="card">✈️ Airport Pickup & Drop</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Our Car Fleet</h2>
+<div class="grid">
+<div class="card">
+<img src="https://www.savaari.com/assets/seo/savaari-etios-cab.webp">
+<h3>Swift Dzire</h3>
+<p>4 Seater • AC</p>
+<a href="https://wa.me/919305264752" class="btn whatsapp">Book Now</a>
+</div>
+<div class="card">
+<img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/115777/ertiga-exterior-right-front-three-quarter.jpeg">
+<h3>Ertiga</h3>
+<p>6 Seater • Family Trip</p>
+<a href="https://wa.me/919305264752" class="btn whatsapp">Book Now</a>
+</div>
+<div class="card">
+<img src="https://imgd.aeplcdn.com/664x374/n/cw/ec/51436/innova-crysta-exterior-right-front-three-quarter.jpeg">
+<h3>Innova</h3>
+<p>7 Seater • Premium</p>
+<a href="https://wa.me/919305264752" class="btn whatsapp">Book Now</a>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Why Choose Us</h2>
+<div class="grid">
+<div class="card">✔ Experienced Drivers</div>
+<div class="card">✔ Clean Cars</div>
+<div class="card">✔ On Time Pickup</div>
+<div class="card">✔ 24×7 Support</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Customer Reviews</h2>
+<div class="grid">
+<div class="card">⭐️⭐️⭐️⭐️⭐️<br>Best taxi service in Varanasi.<br><b>Amit Sharma</b></div>
+<div class="card">⭐️⭐️⭐️⭐️⭐️<br>Affordable and on time pickup.<br><b>Neha Singh</b></div>
+<div class="card">⭐️⭐️⭐️⭐️⭐️<br>Highly recommended.<br><b>Rahul Verma</b></div>
+</div>
+</section>
+
+<section class="section contact">
+<h2>Book Your Cab Now</h2>
+<a href="https://wa.me/919305264752" class="btn whatsapp">Chat on WhatsApp</a><br><br>
+<a href="tel:9305264752" class="btn call">Call 9305264752</a><br><br>
+<a href="tel:9455522307" class="btn call">Call 9455522307</a>
+<iframe class="map" src="https://maps.google.com/maps?q=Sigra%20Varanasi&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<div class="footer">© 2026 Varanasi Taxi Service</div>
+
+<div class="floating">
+<a href="https://wa.me/919305264752" class="btn whatsapp">WhatsApp</a>
+<a href="tel:9305264752" class="btn call">Call</a>
+</div>
+
+</body>
+</html>
